@@ -1,0 +1,7 @@
+# Build artifacts (optional: keep Releases for prebuilt exe)
+*.pdb
+*.user
+*.suo
+*.log
+config.ini
+screenshot_gen.ps1
